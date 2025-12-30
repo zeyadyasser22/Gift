@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>❤️ For My Love</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- DATE MODAL -->
+<div class="overlay" id="dateOverlay">
+  <div class="modal">
+    <h2>💌 دخلي التاريخ الصح</h2>
+    <input type="date" id="dateInput">
+    <button onclick="checkDate()">دخول</button>
+    <p id="errorText"></p>
+  </div>
+</div>
+
+<!-- MUSIC -->
+<audio id="loveSong" src="song.mp3" loop></audio>
+
+<!-- MAIN CONTENT -->
+<div id="content" class="hidden">
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>شطورة يا حبيبي 💖</h1>
+    <p>نورتِ المكان كله</p>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery">
+    <h2>📸 صورنا</h2>
+    <div class="images">
+      <img src="images/1.jpeg" alt="صورة جميلة">
+      <img src="images/2.jpeg" alt="صورة جميلة">
+      <img src="images/3.jpeg" alt="صورة جميلة">
+      <img src="images/4.jpeg" alt="صورة جميلة">
+      <img src="images/5.jpeg" alt="صورة جميلة">
+      <img src="images/6.jpeg" alt="صورة جميلة">
+    </div>
+
+    <h2>🎥 فيديوهاتنا</h2>
+    <div class="videos-container">
+      <div class="video-item">
+        <video controls preload="metadata">
+          <source src="videos/video.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="video-item">
+        <video controls preload="metadata">
+          <source src="videos/video2.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="video-item hidden-video">
+        <video controls preload="metadata">
+          <source src="videos/video3.mp4" type="video/mp4">
+        </video>
+      </div>
+      <!-- Add more videos here as hidden-video class -->
+    </div>
+    <button class="show-more-btn" id="showMoreVideos" onclick="toggleMoreVideos()">
+      <span class="btn-text">شوف المزيد من الفيديوهات 💕</span>
+      <span class="btn-icon">▼</span>
+    </button>
+  </section>
+
+  <!-- LOVE TEXT -->
+  <section class="love-text">
+    <h2>💗 كلام من قلبي</h2>
+    <p>
+        انتي مش بس حبيبتي،
+        انتي الدنيا لما بتضحك، والراحة لما أتعب،
+        انتي الأمان اللي قلبي بيجري عليه من غير تفكير،
+        وأماني اللي بدعي ربنا عليها كل يوم من غير ما أزهق.
+        
+        وجودك في حياتي نعمة كبيرة،
+        نعمة بتخليني أحمد ربنا وأنا مطمن،
+        لأن معاكي الضحكة غير، والكلام ليه طعم،
+        والدنيا حتى في وحشها بتبقى أحن شوية.
+        
+        انتي اللي بتفهميني من غير ما أتكلم،
+        وتحضنيني حتى وأنا ساكت،
+        انتي مش شخص في حياتي،
+        انتي الحياة اللي أنا راضي ومبسوط بيها.
+        
+        معاكي أنا مش محتاج حاجة،
+        ولا مستني حاجة من الدنيا،
+        كفاية إنك موجودة،
+        وكفاية إني أحبك بالشكل ده…
+        حب هادي، ثابت، وكبير أوي أوي 💕
+    </p>
+  </section>
+
+  <!-- THANK YOU -->
+  <section class="thanks">
+    <h2>🌸 شكرًا</h2>
+    <p>
+        شكرًا إنك في حياتي،
+        شكرًا على وجودك اللي فارق معايا في كل يوم وفي كل لحظة،
+        شكرًا على حبك اللي دايمًا سابق أي خوف،
+        وعلى صبرك اللي عمره ما خلاني أحس إني لوحدي.
+        
+        شكرًا على ضحكتك اللي بتغير مود يومي كله،
+        وعلى كلامك اللي بيطمني حتى وأنا تايه،
+        وعلى قلبك اللي شايلني من غير ما أطلب،
+        وعلى إنك دايمًا جنبي حتى وأنا مش في أحسن حالاتي.
+        
+        أنا محظوظ بيكي أوي،
+        محظوظ بقلبك، وبروحك، وبكل تفصيلة فيكي،
+        محظوظ إني بحبك،
+        وأكتر حظ في الدنيا إني محبوب منك.
+        
+        وجودك في حياتي مش عادي،
+        ده نعمة كبيرة وأنا واخد بالي منها،
+        وكل يوم بقول الحمد لله…
+        إنك انتي اللي في حياتي، مش حد تاني 💖
+    </p>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
